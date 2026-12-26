@@ -139,6 +139,7 @@ In Denmark, there are several public holidays during the first half of the year.
 * [Tipster](https://www.tipster.io/drops/)
 * [NightPay](https://www.nightpay.com/)
 * [Minetilbud](https://www.minetilbud.dk/) _Weekly flyers and offers from Danish supermarkets and stores_
+* [DepartGuru](https://departguru.com/en/from/copenhagen/) _Flights from Copenhagen below the usual price of the route, checked every day; in English_
 
 ### Young People & Students
 
